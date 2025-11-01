@@ -7,10 +7,10 @@ for t in tasks :
     print('')
     tasks_done_or_not=input(f'do you finish {t} already :').lower()
     if tasks_done_or_not == 'yes' :
-        print ('nice job ')
+        print ('nice job ✅')
         tasks_done.append(t)
     else :
-        print('try not to put it of ')
+        print('try not to put it of 💪 ')
         tasks_will_done.append(t)
     print('')
     print('------------------')
@@ -21,7 +21,7 @@ if progress == 'yes' :
     print('*********** Tasks done ************')
     print(tasks_done)
     print('')
-    print('*********** Tasks not done ************')
+    print('*********** Tasks will done ************')
     print(tasks_will_done)
 else :
-    print('ok')
+    print("Okay, keep going! 🚀")
